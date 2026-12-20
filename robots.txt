@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fuguloi.github.io/sitemap.xml
